@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ApidozeroApplication {
+public class NinjasApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ApidozeroApplication.class, args);
+		SpringApplication.run(NinjasApplication.class, args);
 	}
 
 }
